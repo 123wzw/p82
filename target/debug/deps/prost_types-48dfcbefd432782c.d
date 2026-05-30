@@ -1,0 +1,12 @@
+D:\标注项目\0524\p82\target\debug\deps\prost_types-48dfcbefd432782c.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\datetime.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\any.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\duration.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\timestamp.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\type_url.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\compiler.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\protobuf.rs
+
+D:\标注项目\0524\p82\target\debug\deps\libprost_types-48dfcbefd432782c.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\datetime.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\any.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\duration.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\timestamp.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\type_url.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\compiler.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\protobuf.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\datetime.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\any.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\duration.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\timestamp.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\type_url.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\compiler.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\prost-types-0.12.6\src\protobuf.rs:

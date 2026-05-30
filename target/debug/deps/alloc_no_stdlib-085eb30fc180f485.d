@@ -1,0 +1,10 @@
+D:\标注项目\0524\p82\target\debug\deps\alloc_no_stdlib-085eb30fc180f485.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\allocated_memory\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\allocated_memory\index_macro.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\stack_allocator.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\allocated_stack_memory.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\init.rs
+
+D:\标注项目\0524\p82\target\debug\deps\liballoc_no_stdlib-085eb30fc180f485.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\allocated_memory\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\allocated_memory\index_macro.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\stack_allocator.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\allocated_stack_memory.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\init.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\allocated_memory\mod.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\allocated_memory\index_macro.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\stack_allocator.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\allocated_stack_memory.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\alloc-no-stdlib-2.0.4\src\init.rs:

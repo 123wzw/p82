@@ -1,0 +1,13 @@
+D:\标注项目\0524\p82\target\debug\deps\semver-916a15b4720e667e.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\display.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\error.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\eval.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\identifier.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\impls.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\parse.rs
+
+D:\标注项目\0524\p82\target\debug\deps\libsemver-916a15b4720e667e.rlib: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\display.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\error.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\eval.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\identifier.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\impls.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\parse.rs
+
+D:\标注项目\0524\p82\target\debug\deps\libsemver-916a15b4720e667e.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\display.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\error.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\eval.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\identifier.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\impls.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\parse.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\display.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\error.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\eval.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\identifier.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\impls.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\semver-1.0.28\src\parse.rs:

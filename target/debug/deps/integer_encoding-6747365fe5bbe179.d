@@ -1,0 +1,11 @@
+D:\标注项目\0524\p82\target\debug\deps\integer_encoding-6747365fe5bbe179.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\fixed.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\fixed_tests.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\varint.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\varint_tests.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\reader.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\writer.rs
+
+D:\标注项目\0524\p82\target\debug\deps\libinteger_encoding-6747365fe5bbe179.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\fixed.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\fixed_tests.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\varint.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\varint_tests.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\reader.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\writer.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\fixed.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\fixed_tests.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\varint.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\varint_tests.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\reader.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\integer-encoding-3.0.4\src\writer.rs:

@@ -1,0 +1,20 @@
+D:\标注项目\0524\p82\target\debug\deps\rustversion-cccb962627cfa13f.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\attr.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\bound.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\constfn.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\date.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\error.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\expand.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\expr.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\iter.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\release.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\time.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\token.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\version.rs D:\标注项目\0524\p82\target\debug\build\rustversion-a59729f7bbf58ab1\out\version.expr
+
+D:\标注项目\0524\p82\target\debug\deps\rustversion-cccb962627cfa13f.dll: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\attr.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\bound.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\constfn.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\date.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\error.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\expand.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\expr.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\iter.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\release.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\time.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\token.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\version.rs D:\标注项目\0524\p82\target\debug\build\rustversion-a59729f7bbf58ab1\out\version.expr
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\attr.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\bound.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\constfn.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\date.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\error.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\expand.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\expr.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\iter.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\release.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\time.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\token.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\rustversion-1.0.22\src\version.rs:
+D:\标注项目\0524\p82\target\debug\build\rustversion-a59729f7bbf58ab1\out\version.expr:
+
+# env-dep:OUT_DIR=D:\\标注项目\\0524\\p82\\target\\debug\\build\\rustversion-a59729f7bbf58ab1\\out

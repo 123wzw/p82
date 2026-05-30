@@ -1,0 +1,2 @@
+fn(axum::extract::Query<QueryRangeParams>, State<AppState>) -> impl futures::Future<Output = Result<Json<QueryResponse>, TsdbError>> {query_range}
+fn(axum::extract::Query<QueryRangeParams>, State<AppState>) -> impl futures::Future<Output = Result<Json<QueryResponse>, TsdbError>> {query_range}: Handler<_, _>

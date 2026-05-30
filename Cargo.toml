@@ -1,0 +1,81 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/common",
+    "crates/promql-parser",
+    "crates/query-engine",
+    "crates/inverted-index",
+    "crates/storage",
+    "crates/optimizer",
+    "crates/coordinator",
+    "crates/api",
+    "crates/cli",
+    "crates/benchmarks",
+    "crates/chaos-tests",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+common = { path = "crates/common" }
+promql-parser = { path = "crates/promql-parser" }
+query-engine = { path = "crates/query-engine" }
+inverted-index = { path = "crates/inverted-index" }
+storage = { path = "crates/storage" }
+optimizer = { path = "crates/optimizer" }
+coordinator = { path = "crates/coordinator" }
+api = { path = "crates/api" }
+
+arrow = { version = "52.1", features = ["prettyprint"] }
+arrow-array = "52.1"
+arrow-buffer = "52.1"
+arrow-schema = "52.1"
+arrow-select = "52.1"
+parquet = { version = "52.1", features = ["arrow", "async"] }
+roaring = "0.10"
+nom = "7.1"
+nom_locate = "4.1"
+futures = "0.3"
+tokio = { version = "1", features = ["full"] }
+tokio-stream = "0.1"
+tonic = { version = "0.12", features = ["prost", "tls"] }
+tonic-web = "0.12"
+tower = { version = "0.4", features = ["util"] }
+tower-http = { version = "0.5", features = ["cors", "limit"] }
+prost = "0.12"
+prost-types = "0.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+thiserror = "1"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+chrono = { version = "=0.4.38", features = ["serde"] }
+bytes = "1"
+dashmap = "5.5"
+parking_lot = "0.12"
+crossbeam = "0.8"
+object_store = { version = "0.10", features = ["aws"] }
+aws-config = "1"
+aws-sdk-s3 = "1"
+raft = "0.8"
+raft-proto = { version = "0.8", features = ["prost-codec"] }
+criterion = { version = "0.5", features = ["html_reports"] }
+rand = "0.8"
+clap = { version = "4", features = ["derive"] }
+url = "2"
+hex = "0.4"
+reqwest = { version = "0.12", features = ["json"] }
+csv = "1.3"
+axum = "0.7"
+http-body-util = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"

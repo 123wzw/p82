@@ -1,0 +1,11 @@
+D:\标注项目\0524\p82\target\debug\deps\futures_core-c27d2658ec797d42.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\future.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\stream.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\poll.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\__internal\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\__internal\atomic_waker.rs
+
+D:\标注项目\0524\p82\target\debug\deps\libfutures_core-c27d2658ec797d42.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\future.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\stream.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\poll.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\__internal\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\__internal\atomic_waker.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\future.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\stream.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\mod.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\poll.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\__internal\mod.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\futures-core-0.3.32\src\task\__internal\atomic_waker.rs:

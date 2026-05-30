@@ -1,0 +1,12 @@
+D:\标注项目\0524\p82\target\debug\deps\arrow_arith-a885ef2193f5b0f8.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\aggregate.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\arithmetic.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\arity.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\bitwise.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\boolean.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\numeric.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\temporal.rs
+
+D:\标注项目\0524\p82\target\debug\deps\libarrow_arith-a885ef2193f5b0f8.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\aggregate.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\arithmetic.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\arity.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\bitwise.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\boolean.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\numeric.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\temporal.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\aggregate.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\arithmetic.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\arity.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\bitwise.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\boolean.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\numeric.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\arrow-arith-52.2.0\src\temporal.rs:

@@ -1,0 +1,11 @@
+D:\标注项目\0524\p82\target\debug\deps\lexical_parse_integer-8b12c7e427346527.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\shared.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\algorithm.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\compact.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\options.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\parse.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\api.rs
+
+D:\标注项目\0524\p82\target\debug\deps\liblexical_parse_integer-8b12c7e427346527.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\shared.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\algorithm.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\compact.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\options.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\parse.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\api.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\shared.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\algorithm.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\compact.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\options.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\parse.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\lexical-parse-integer-0.8.6\src\api.rs:

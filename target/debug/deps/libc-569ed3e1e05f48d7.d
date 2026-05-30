@@ -1,0 +1,13 @@
+D:\标注项目\0524\p82\target\debug\deps\libc-569ed3e1e05f48d7.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\macros.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\new\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\new\common\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\new\ucrt\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\primitives.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\windows\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\windows\msvc\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\types.rs
+
+D:\标注项目\0524\p82\target\debug\deps\liblibc-569ed3e1e05f48d7.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\macros.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\new\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\new\common\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\new\ucrt\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\primitives.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\windows\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\windows\msvc\mod.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\types.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\macros.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\new\mod.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\new\common\mod.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\new\ucrt\mod.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\primitives.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\windows\mod.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\windows\msvc\mod.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\libc-0.2.186\src\types.rs:

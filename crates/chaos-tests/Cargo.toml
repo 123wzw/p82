@@ -1,0 +1,13 @@
+[package]
+name = "chaos-tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+common = { workspace = true }
+storage = { workspace = true }
+inverted-index = { workspace = true }
+tokio = { workspace = true }
+rand = { workspace = true }
+tracing = { workspace = true }

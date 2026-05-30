@@ -1,0 +1,1 @@
+impl futures::Future<Output = Result<Vec<arrow::array::RecordBatch>, TsdbError>>: std::marker::Send

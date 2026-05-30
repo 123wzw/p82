@@ -1,0 +1,12 @@
+[package]
+name = "promql-parser"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+common = { workspace = true }
+nom = { workspace = true }
+nom_locate = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }

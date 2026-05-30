@@ -1,0 +1,1 @@
+Pin<Box<futures::stream::Then<futures::stream::Iter<std::vec::IntoIter<PhysicalPlan>>, {async block@crates\query-engine\src\executor.rs:205:17: 205:27}, {closure@crates\query-engine\src\executor.rs:200:19: 200:30}>>>
